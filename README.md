@@ -1,15 +1,25 @@
-# DiscPlayer-TV Premium — Samsung Edition
+# DiscPlayer-TV Premium — Samsung Edition v0.2.0
+Independent Tizen port of [DiscPlayer-TV Premium](https://github.com/Cruyfford/DiscPlayer-TV-Premium). Original Android repository unchanged.
 
-Independent port of [DiscPlayer-TV Premium](https://github.com/Cruyfford/DiscPlayer-TV-Premium). Android repository remains unchanged.
+## Development preview
+- Removable storage browser, AVPlay, HTTP(S) playback, remote navigation, history/resume.
+- Premium movie preview with TMDB posters, overview and rating; enter your v3 API key in Settings.
+- OpenSubtitles.com search/download for Arabic and English (requires API key, network/API quota and CORS/TLS support). Downloaded SRT text is rendered by the app; local same-name SRT uses AVPlay. Subtitle size setting.
+- No keys committed or injected into public builds. Settings are stored locally on the TV; app storage is not a secure secret vault.
 
-Development preview. Target: Tizen TV from 2.3 onward, subject to actual hardware and signing tests. Legacy Samsung 2010–2014 and some 2015 devices need a different SDK and runtime; not yet implemented.
+## Build signed WGT on Windows
+Install Tizen Studio, TV Extension and Samsung Certificate Extension. Create a Samsung TV certificate profile with the target TV DUID. From PowerShell:
+```powershell
+.\scripts\build-wgt.ps1 -Profile "YourSamsungProfile"
+```
+Output: dist/DiscPlayer-TV-Premium.wgt. Enable Developer Mode and use Device Manager to install. The GitHub Actions workflow checks JS/XML and uploads a SOURCE ZIP, not a signed WGT.
 
-The initial Tizen implementation uses the official removable-storage filesystem API and AVPlay for mounted media, with ES5 JavaScript for older web engines. USB optical drives require raw USB/SCSI access not exposed by these APIs; DVD menus, disc ripping, protected discs and ISO playback are not supported by this port. A mounted optical data disc can be browsed only if the TV exposes it as storage.
-
-## Build
-Install Tizen Studio, TV Extension and Samsung Certificate Extension. Import the `tizen` directory as a TV web project, create a Samsung certificate profile including the TV DUID, enable Developer Mode and connect the TV in Device Manager. Build Signed Package and install the resulting WGT. Older TV SDK availability and signature compatibility vary. No signed WGT or physical TV test yet.
+## Compatibility
+Target Tizen 2.3+ (2015 onward), no physical TV validation yet. Older Samsung Legacy/Orsay needs separate SDK and media APIs; not implemented. USB means mounted filesystem, not raw SCSI optical drives. DVD navigation, protected discs, ripping, ISO playback and Blu-ray are not implemented. Supported codecs depend on TV. Old TLS/browser limitations may affect online services.
 
 ## References
 - https://developer.samsung.com/smarttv/develop/guides/data-handling/handling-usb-storages.html
 - https://developer.samsung.com/smarttv/develop/guides/multimedia/media-playback/using-avplay.html
-- https://developer.samsung.com/smarttv/legacy/samsung-legacy-platform-faq.html
+- https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/command-line-interface.html
+- https://developer.themoviedb.org/docs/getting-started
+- https://www.opensubtitles.com/

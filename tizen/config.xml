@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="http://cruyfford.com/discplayer/samsung" version="0.1.0" viewmodes="maximized">
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="http://cruyfford.com/discplayer/samsung" version="0.2.0" viewmodes="maximized">
 <tizen:application id="Cruyfford1.DiscPlayer" package="Cruyfford1" required_version="2.3"/>
 <content src="index.html"/>
 <name>DiscPlayer-TV Premium</name>
 <tizen:profile name="tv-samsung"/>
 <tizen:privilege name="http://tizen.org/privilege/filesystem.read"/>
+<tizen:privilege name="http://tizen.org/privilege/mediastorage"/>
+<tizen:privilege name="http://tizen.org/privilege/externalstorage"/>
 <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
 <tizen:privilege name="http://tizen.org/privilege/internet"/>
 <tizen:setting screen-orientation="landscape" context-menu="disable" background-support="disable" encryption="disable" install-location="auto" hwkey-event="enable"/>
