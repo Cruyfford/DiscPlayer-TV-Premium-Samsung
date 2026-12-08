@@ -1,0 +1,7 @@
+*.wgt
+*.p12
+*.pfx
+.author-signature.xml
+author-signature.xml
+signature1.xml
+tizen/.buildResult/
