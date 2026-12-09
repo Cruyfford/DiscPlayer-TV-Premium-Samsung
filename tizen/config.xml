@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="http://cruyfford.com/discplayer/samsung" version="0.3.0" viewmodes="maximized">
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="http://cruyfford.com/discplayer/samsung" version="0.3.1" viewmodes="maximized">
 <tizen:application id="Cruyfford1.DiscPlayer" package="Cruyfford1" required_version="2.3"/>
 <content src="index.html"/>
 <name>DiscPlayer-TV Premium</name>
 <tizen:profile name="tv-samsung"/>
+<feature name="http://tizen.org/feature/screen.size.all"/>
 <tizen:privilege name="http://tizen.org/privilege/filesystem.read"/>
 <tizen:privilege name="http://tizen.org/privilege/mediastorage"/>
 <tizen:privilege name="http://tizen.org/privilege/externalstorage"/>
