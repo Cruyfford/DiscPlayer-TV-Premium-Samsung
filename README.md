@@ -1,4 +1,4 @@
-# DiscPlayer-TV Premium — Samsung Edition v0.2.0
+# DiscPlayer-TV Premium — Samsung Edition v0.3.0
 Independent Tizen port of [DiscPlayer-TV Premium](https://github.com/Cruyfford/DiscPlayer-TV-Premium). Original Android repository unchanged.
 
 ## Development preview
@@ -23,3 +23,6 @@ Target Tizen 2.3+ (2015 onward), no physical TV validation yet. Older Samsung Le
 - https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/command-line-interface.html
 - https://developer.themoviedb.org/docs/getting-started
 - https://www.opensubtitles.com/
+
+## Android visual port
+The 1536×864 layout is adapted from Android MainActivity and PlayerActivity: original app launcher artwork, header chips, centered no-drive state, poster at left, title/metadata/action buttons, backdrop gradients and recently watched row, with separate USB browser and center playback controls. USB media replaces the unsupported raw DVD workflow. Visual parity is approximate (TV fonts, native dialogs and decoder differ). No physical TV test yet.
